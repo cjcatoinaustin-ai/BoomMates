@@ -1,0 +1,79 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BoomMates – Find a Roommate, Not a Retirement Plan</title><!-- Tailwind CDN --><script src="https://cdn.tailwindcss.com"></script><!-- Framer Motion via CDN (light animations) --><script src="https://unpkg.com/framer-motion/dist/framer-motion.umd.js"></script><style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+</style></head><body class="bg-gray-100 text-gray-900"><!-- APP SHELL --><div class="max-w-md mx-auto min-h-screen bg-white shadow-xl">  <!-- HEADER -->  <header class="p-4 border-b flex items-center justify-between">
+    <div>
+      <h1 class="text-2xl font-bold">Boom<span class="text-blue-600">Mates</span></h1>
+      <p class="text-xs text-gray-500">Because rent didn’t retire with you</p>
+    </div>
+    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-semibold">CJ</div>
+  </header>  <!-- FILTER BAR -->  <section class="p-4 space-y-3">
+    <div class="flex gap-2">
+      <select class="w-full border rounded-lg p-2 text-sm">
+        <option>Within 10 miles</option>
+        <option>Within 25 miles</option>
+        <option>Anywhere warm</option>
+      </select>
+      <select class="w-full border rounded-lg p-2 text-sm">
+        <option>Budget: $500–$900</option>
+        <option>Under $700</option>
+        <option>Social Security Only</option>
+      </select>
+    </div><div class="flex gap-2">
+  <button class="flex-1 border rounded-full px-3 py-1 text-xs">🐕 Pet Friendly</button>
+  <button class="flex-1 border rounded-full px-3 py-1 text-xs">🚭 No Smoking</button>
+  <button class="flex-1 border rounded-full px-3 py-1 text-xs">🕰 Early Riser</button>
+</div>
+
+  </section>  <!-- MATCH CARDS -->  <main class="px-4 space-y-4"><!-- CARD -->
+<div class="bg-gray-50 border rounded-2xl p-4 shadow-sm">
+  <div class="flex items-center gap-3">
+    <div class="w-14 h-14 rounded-full bg-gray-300"></div>
+    <div class="flex-1">
+      <h3 class="font-semibold">Gary, 67</h3>
+      <p class="text-xs text-gray-500">Former electrician · Fixed income</p>
+    </div>
+    <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Good Match</span>
+  </div>
+
+  <p class="text-sm mt-3">Looking to split rent. Goes to bed at 9pm. Watches WWII documentaries loudly.</p>
+
+  <div class="flex gap-2 mt-4">
+    <button class="flex-1 bg-blue-600 text-white rounded-lg py-2 text-sm">View Profile</button>
+    <button class="flex-1 border rounded-lg py-2 text-sm">Message</button>
+  </div>
+</div>
+
+<!-- CARD -->
+<div class="bg-gray-50 border rounded-2xl p-4 shadow-sm">
+  <div class="flex items-center gap-3">
+    <div class="w-14 h-14 rounded-full bg-gray-300"></div>
+    <div class="flex-1">
+      <h3 class="font-semibold">Linda, 63</h3>
+      <p class="text-xs text-gray-500">Divorced · Still working part-time</p>
+    </div>
+    <span class="text-xs bg-yellow-100 text-yellow-700 px-2 py-1 rounded-full">Maybe</span>
+  </div>
+
+  <p class="text-sm mt-3">Quiet, clean, allergic to cats. Strong opinions about thermostats.</p>
+
+  <div class="flex gap-2 mt-4">
+    <button class="flex-1 bg-blue-600 text-white rounded-lg py-2 text-sm">View Profile</button>
+    <button class="flex-1 border rounded-lg py-2 text-sm">Message</button>
+  </div>
+</div>
+
+  </main>  <!-- BOTTOM NAV -->  <nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white border-t">
+    <div class="flex justify-around text-xs py-2">
+      <button class="flex flex-col items-center text-blue-600">🏠<span>Browse</span></button>
+      <button class="flex flex-col items-center">❤️<span>Matches</span></button>
+      <button class="flex flex-col items-center">💬<span>Messages</span></button>
+      <button class="flex flex-col items-center">⚙️<span>Settings</span></button>
+    </div>
+  </nav></div></body>
+</html>
